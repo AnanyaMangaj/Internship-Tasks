@@ -67,7 +67,7 @@ graph LR
     style K fill:#1a1a2e,color:#fff,stroke:#FFD700,stroke-width:3px
     style L fill:#16213e,color:#fff,stroke:#00D4FF,stroke-width:3px
 ```
-
+   
 ---
 
 ## 📅 Weekly Breakdown   
