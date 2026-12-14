@@ -40,7 +40,7 @@ Each week covers a new concept — from Python basics and data cleaning to machi
 
 ## 🗺️ The 13-Week Learning Map      
 
-```mermaid
+```mermaid 
 graph LR
     A[🐍 Week 1\nPython Basics] --> B[🧹 Week 2\nData Cleaning]
     B --> C[📊 Week 3\nEDA & Viz]
